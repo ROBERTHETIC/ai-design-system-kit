@@ -28,7 +28,6 @@ https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/manifest.jso
 | L3 | 需要实际进入 Figma 修改 | `04_figma_execution_protocol.md` |
 | L4 | 交付前检查质量 | `05_audit_and_stability_checklist.md` |
 | L5 | 要发布到云端或给别人接手 | `01_progressive_disclosure_cloud_playbook.md` |
-| Show | 面试或复盘展示 | `06_interview_showcase_story.md` |
 
 ## 当前项目绑定
 
