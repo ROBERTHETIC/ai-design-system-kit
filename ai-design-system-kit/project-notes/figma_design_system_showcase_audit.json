@@ -1,0 +1,77 @@
+{
+  "target": {
+    "fileKey": "Shnh7UfyeNJRgop8wQeN90",
+    "pageId": "103:11218",
+    "pageName": "AI Design System / Components 原样组件库",
+    "rootId": "154:12274",
+    "rootName": "AI Design System Kit / Stable Generation System",
+    "url": "https://www.figma.com/design/Shnh7UfyeNJRgop8wQeN90/Untitled?node-id=154-12274"
+  },
+  "pass": true,
+  "issueCount": 0,
+  "checks": {
+    "sectionsPresent": "pass",
+    "autoLayoutHeight": "pass",
+    "componentInstancesPreserved": "pass",
+    "visiblePlaceholderText": "pass",
+    "buttonLabelWrapping": "pass",
+    "visibleTextOverlap": "pass"
+  },
+  "root": {
+    "width": 1440,
+    "height": 2947,
+    "childCount": 13,
+    "sharedPluginData": {
+      "namespace": "ai_ds_kit",
+      "version": "2026-06-28.1",
+      "role": "design-system-showcase"
+    }
+  },
+  "sections": [
+    "Cover / AI Design System Kit",
+    "Section Header / 1. Generation Principles / 生成原则",
+    "Principle Cards",
+    "Section Header / 2. Foundations / 基础规范",
+    "Foundation Board",
+    "Section Header / 3. Progressive Disclosure / 渐进式披露",
+    "Progressive Disclosure Flow",
+    "Section Header / 4. Component Roles / 组件放置规则",
+    "Component Role Matrix",
+    "Section Header / 5. Real Instances / 原样组件实例展示",
+    "Component Instance Showcase",
+    "Section Header / 6. Audit Loop / 审查闭环",
+    "Audit Cards"
+  ],
+  "componentInstanceSets": [
+    {
+      "id": "154:12476",
+      "name": "Instance Sample / Button / Cancel",
+      "mainSet": "Buttons 按钮/按钮"
+    },
+    {
+      "id": "154:12479",
+      "name": "Instance Sample / Button / Primary",
+      "mainSet": "Buttons 按钮/按钮"
+    },
+    {
+      "id": "154:12485",
+      "name": "Instance Sample / Sheets 模态弹窗",
+      "mainSet": "Sheets 模态弹窗"
+    },
+    {
+      "id": "154:12527",
+      "name": "Instance Sample / Dialog 弹窗",
+      "mainSet": "Dialog 弹窗/弹窗"
+    },
+    {
+      "id": "I154:12527;454:23164",
+      "name": "Button Layout",
+      "mainSet": "Buttons 按钮/按钮组"
+    }
+  ],
+  "metrics": {
+    "textCount": 102,
+    "visiblePlaceholderCount": 0,
+    "visibleTextOverlapCount": 0
+  }
+}

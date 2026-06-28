@@ -1,0 +1,52 @@
+{
+  "version": "2026-06-28.1",
+  "projectId": "replace_with_project_slug",
+  "projectName": "Replace With Project Name",
+  "projectMode": "reference_based",
+  "status": "template",
+  "figma": {
+    "fileKey": null,
+    "generatedArea": {
+      "name": "Generated",
+      "nodeId": null,
+      "required": true,
+      "notes": "Where new AI-generated screens, components, and notes should be placed."
+    },
+    "masterReference": {
+      "name": null,
+      "nodeId": null,
+      "required": false,
+      "preserve": ["navigation", "safe_area", "tabs", "page_margins", "type_hierarchy", "color_mode"],
+      "notes": "Set to null for zero-to-one projects."
+    },
+    "designerReferences": [],
+    "componentSources": [],
+    "iconSources": [],
+    "auditedGeneratedSources": []
+  },
+  "tokens": {
+    "system_colors": [],
+    "font": [],
+    "spacing": [],
+    "corner": [],
+    "line": []
+  },
+  "tokenManifest": {
+    "source": "token_sources_manifest_template.json",
+    "cloudSource": null,
+    "requiredFamilies": ["system_colors", "font", "spacing", "corner", "line"],
+    "allRequiredFamiliesDeclared": false
+  },
+  "componentRegistry": {
+    "genericRegistry": "component_registry.json",
+    "projectSpecificRegistry": null
+  },
+  "fallbackPolicy": {
+    "askUserWhenMissingCoreComponent": true,
+    "allowTemporaryComposition": true,
+    "requiresGapNote": true,
+    "doNotCreateIndependentVisualStyle": true
+  },
+  "knownGaps": [],
+  "handoffNotes": []
+}

@@ -1,0 +1,52 @@
+{
+  "version": "2026-06-28.1",
+  "purpose": "Template for project-specific component registry. Copy this file and bind knownNodes after inspecting the target Figma project.",
+  "components": [
+    {
+      "role": "Button",
+      "semanticUse": ["primary_action", "secondary_action", "danger_action", "footer_cta"],
+      "searchTerms": ["Button", "Buttons", "按钮", "Primary", "Cancel"],
+      "knownNodes": {},
+      "requiredFields": ["label", "intent", "usage"],
+      "hardRules": ["Text must be single-line.", "Use token radius and height.", "Danger actions use error token."]
+    },
+    {
+      "role": "BottomSheetHeader",
+      "semanticUse": ["create", "edit", "picker", "permission_sheet"],
+      "searchTerms": ["Sheet", "Bottom Sheet", "模态弹窗"],
+      "knownNodes": {},
+      "requiredFields": ["title", "closeAction"],
+      "hardRules": ["Use library sheet header when available.", "Do not hand-draw title and close icon."]
+    },
+    {
+      "role": "Dialog",
+      "semanticUse": ["danger_confirm", "secondary_confirm"],
+      "searchTerms": ["Dialog", "Confirm", "弹窗"],
+      "knownNodes": {},
+      "requiredFields": ["title", "description", "actions", "intent"],
+      "hardRules": ["Use library dialog when available.", "Use one cancel and one primary/danger action."]
+    },
+    {
+      "role": "ListRow",
+      "semanticUse": ["settings_item", "folder_item", "user_item", "media_item"],
+      "searchTerms": ["List Row", "Row", "Cell", "列表"],
+      "knownNodes": {},
+      "requiredFields": ["prefix", "title", "subtitle", "trailing", "interaction"],
+      "hardRules": ["Trailing has one primary state.", "Do not show checkmarks unless selectable."]
+    },
+    {
+      "role": "Icon",
+      "semanticUse": ["navigation", "status", "action", "folder", "media"],
+      "searchTerms": ["icon", "图标"],
+      "knownNodes": {},
+      "requiredFields": ["iconSemantic", "size", "colorRole"],
+      "hardRules": ["Use semantic icon source.", "Do not hand-draw or detach icons."]
+    }
+  ],
+  "askUserWhen": [
+    "A required core component cannot be found.",
+    "Two component candidates conflict semantically.",
+    "A temporary composition would become a repeated product pattern."
+  ]
+}
+

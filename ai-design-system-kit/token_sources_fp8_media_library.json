@@ -1,0 +1,58 @@
+{
+  "version": "2026-06-28.13",
+  "purpose": "Current FP8 token source manifest. Use repositoryRelativeSources after GitHub upload; keep localFallbacks only for the original local machine.",
+  "status": "github_package_ready_cloud_pending",
+  "github": {
+    "repositoryName": "ai-design-system-kit",
+    "defaultBranch": "main",
+    "rawBaseTemplate": "https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/"
+  },
+  "tokenFamilies": {
+    "system_colors": {
+      "label": "System Colors 颜色",
+      "required": true,
+      "cloudFolderTemplate": "https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/design-tokens/system-colors/",
+      "modes": {
+        "light": "design-tokens/system-colors/eufy_light.tokens.json",
+        "dark": "design-tokens/system-colors/eufy_dark.tokens.json"
+      },
+      "localFallbacks": [
+        "/Users/robert/Downloads/飞书20260627-231541/System Colors 颜色/eufy_light.tokens.json",
+        "/Users/robert/Downloads/飞书20260627-231541/System Colors 颜色/eufy_dark.tokens.json"
+      ]
+    },
+    "font": {
+      "label": "Font 字号",
+      "required": true,
+      "repositoryRelativeSources": ["design-tokens/font/ds.tokens.json"],
+      "cloudSourceTemplate": "https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/design-tokens/font/ds.tokens.json",
+      "localFallbacks": ["/Users/robert/Downloads/飞书20260627-231541/Font 字号/ds.tokens.json"]
+    },
+    "spacing": {
+      "label": "Spacing 间距",
+      "required": true,
+      "repositoryRelativeSources": ["design-tokens/spacing/eufy.tokens.json"],
+      "cloudSourceTemplate": "https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/design-tokens/spacing/eufy.tokens.json",
+      "localFallbacks": ["/Users/robert/Downloads/飞书20260627-231541/Spacing 间距/eufy.tokens.json"]
+    },
+    "corner": {
+      "label": "Corner 圆角",
+      "required": true,
+      "repositoryRelativeSources": ["design-tokens/corner/eufy.tokens.json"],
+      "cloudSourceTemplate": "https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/design-tokens/corner/eufy.tokens.json",
+      "localFallbacks": ["/Users/robert/Downloads/飞书20260627-231541/Corner 圆角/eufy.tokens.json"]
+    },
+    "line": {
+      "label": "Line 描边",
+      "required": true,
+      "repositoryRelativeSources": ["design-tokens/line/eufy.tokens.json"],
+      "cloudSourceTemplate": "https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/design-tokens/line/eufy.tokens.json",
+      "localFallbacks": ["/Users/robert/Downloads/飞书20260627-231541/Line 描边/eufy.tokens.json"]
+    }
+  },
+  "cloudUploadPlan": {
+    "firstUpload": "token_sources_fp8_media_library.json",
+    "replaceNullCloudSourcesAfterUpload": true,
+    "doNotDeleteLocalFallbacksUntilCloudUrlsAreVerified": true
+  }
+}

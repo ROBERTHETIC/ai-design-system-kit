@@ -1,0 +1,171 @@
+{
+  "最小高度": {
+    "ref": {
+      "min_height": {
+        "m": {
+          "$type": "number",
+          "$value": 48,
+          "$description": "最小高度（如menu、toast...）",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:11012:19570",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        },
+        "l": {
+          "$type": "number",
+          "$value": 56,
+          "$description": "最小高度（如 list...）",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:11010:40182",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "边距": {
+    "ref": {
+      "margin": {
+        "m": {
+          "$type": "number",
+          "$value": 16,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:17539",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        },
+        "l": {
+          "$type": "number",
+          "$value": 24,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:17543",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        },
+        "xl": {
+          "$type": "number",
+          "$value": 32,
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:19670",
+            "com.figma.scopes": [
+              "GAP"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "间距": {
+    "ref": {
+      "padding": {
+        "xxs": {
+          "$type": "number",
+          "$value": 2,
+          "$description": "1.列表标题和描述的间距             2.模态弹窗标题和描述的间距",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:17544",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "xs": {
+          "$type": "number",
+          "$value": 4,
+          "$description": "1.小按钮前图标到内容的间距2.按钮后图标到内容的间距   3.按钮倒计时到内容的间距         4.徽标内容到边框水平间距         5.步骤条标题和描述的间距       6.线性导航栏内容到边框水平间距     ",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:19657",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "s": {
+          "$type": "number",
+          "$value": 8,
+          "$description": "1.前图标到内容的间距          2.弹窗图标和文字的间距         3.模态弹窗内容到边框下方向间距                                              4.步骤条进度点和线的间距      5.缀内间距                                6.面性导航栏内容到边框水平间距",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:19660",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "m": {
+          "$type": "number",
+          "$value": 12,
+          "$description": "1.按钮非文本内容到组件边缘的水平间距                                          \n2.按钮之间的间距                 3.按钮组顶部预留间距         4.文本内容区顶部预留                5.图片到内容的间距                   6.文本内容到组件边框的垂直间距",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:19663",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "l": {
+          "$type": "number",
+          "$value": 16,
+          "$description": "1.按钮文本内容到组件边框的水平间距                                      \n2.弹窗文本到配图图标               3.缀间间距",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:19666",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        },
+        "xl": {
+          "$type": "number",
+          "$value": 24,
+          "$description": "1.弹窗内容的侧边距          \n2.弹窗的垂直方向边距                         3.弹窗文本内容到配图               4.模态弹窗内容到上方向边框间距",
+          "$extensions": {
+            "com.figma.variableId": "VariableID:13336:17545",
+            "com.figma.scopes": [
+              "WIDTH_HEIGHT",
+              "GAP"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "弹窗": {
+    "dialog_margin_vertical": {
+      "$type": "number",
+      "$value": "{边距.ref.margin.l}",
+      "$description": "弹窗上下内边距",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:19013:19045",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ]
+      }
+    },
+    "dialog_margin_horizontal": {
+      "$type": "number",
+      "$value": "{边距.ref.margin.l}",
+      "$description": "弹窗上下内边距",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:20186:25557",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ]
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "eufy"
+  }
+}

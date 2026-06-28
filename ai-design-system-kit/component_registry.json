@@ -1,0 +1,149 @@
+{
+  "version": "2026-06-28.1",
+  "purpose": "Machine-readable component source registry for AI-assisted Figma UI generation.",
+  "registryScope": "project_specific_fp8_defaults",
+  "genericTemplate": "component_registry_template.json",
+  "sourceBinding": "project_binding_fp8_media_library.json",
+  "doNotReuseNodeIdsAcrossProjects": true,
+  "note": "Known node IDs in this file are valid for the FP8 binding only. New projects must copy component_registry_template.json and bind their own nodes.",
+  "figmaFile": {
+    "fileKey": "Shnh7UfyeNJRgop8wQeN90",
+    "mainPage": { "name": "Vibe", "id": "0:1" },
+    "generatedSection": { "name": "Generated", "id": "4:4971" },
+    "designerReference": { "name": "媒体库管理&设置", "id": "11:26166" },
+    "iconPage": { "name": "icon", "id": "11:5069" },
+    "designSystemPage": { "name": "AI Design System / Components 原样组件库", "id": "103:11218" },
+    "designSystemKitShowcase": { "name": "AI Design System Kit / Stable Generation System", "id": "154:12274" }
+  },
+  "sourcePriority": [
+    "user_selected_master",
+    "current_page_instances",
+    "designer_reference_page",
+    "local_component_sets",
+    "icon_page",
+    "audited_generated_instances",
+    "temporary_composition_with_gap_note"
+  ],
+  "components": [
+    {
+      "role": "Dialog",
+      "semanticUse": ["danger_confirm", "secondary_confirm"],
+      "preferredSource": "local_component_set_or_audited_instance",
+      "searchTerms": ["Dialog 弹窗", "Confirm", "Remove", "弹窗"],
+      "knownNodes": {
+        "componentSet": "0:2124",
+        "defaultVariant": "0:2125",
+        "auditedInstance": "145:13038"
+      },
+      "requiredFields": ["title", "description", "actions", "intent"],
+      "hardRules": [
+        "Use Dialog 弹窗/弹窗 instance.",
+        "Do not hand-build overlay and white card.",
+        "Use Cancel plus one primary/danger action.",
+        "Overlay covers the full mobile screen."
+      ],
+      "audit": ["component_instance", "button_labels_single_line", "no_visible_placeholder", "no_text_overlap"]
+    },
+    {
+      "role": "BottomSheetHeader",
+      "semanticUse": ["create", "edit", "picker", "permission_sheet"],
+      "preferredSource": "local_component_set_or_audited_instance",
+      "searchTerms": ["Sheets 模态弹窗", "Bottom Sheet", "Sheet Header", "模态弹窗"],
+      "knownNodes": {
+        "componentSet": "0:2694",
+        "defaultVariant": "0:2695",
+        "auditedInstances": ["145:12186", "145:12570"]
+      },
+      "requiredFields": ["title", "closeAction"],
+      "hardRules": [
+        "Header uses Sheets 模态弹窗.",
+        "Do not hand-draw title and close icon.",
+        "Sheet uses top radius 24 and bottom radius 0."
+      ],
+      "audit": ["component_instance", "body_not_overlapping_header", "footer_not_overlapping_body"]
+    },
+    {
+      "role": "Button",
+      "semanticUse": ["primary_action", "secondary_action", "danger_action", "footer_cta"],
+      "preferredSource": "local_component_set_or_audited_instance",
+      "searchTerms": ["Buttons 按钮", "Button", "按钮", "Cancel", "Primary"],
+      "knownNodes": {
+        "componentSet": "0:753",
+        "auditedPrimaryInstance": "116:18915",
+        "auditedSecondaryInstance": "136:12161",
+        "showcasePrimary": "154:12479",
+        "showcaseSecondary": "154:12476"
+      },
+      "requiredFields": ["label", "intent", "usage"],
+      "hardRules": [
+        "Text must be single-line.",
+        "Height is 48 for standard actions.",
+        "Radius is 1000.",
+        "Danger actions use error token."
+      ],
+      "audit": ["label_single_line", "no_placeholder_button_text", "component_instance"]
+    },
+    {
+      "role": "ButtonGroup",
+      "semanticUse": ["dialog_actions", "sheet_footer_actions"],
+      "preferredSource": "local_component_set_or_nested_audited_instance",
+      "searchTerms": ["Buttons 按钮/按钮组", "Button Layout", "按钮组"],
+      "knownNodes": {
+        "componentSet": "0:2086",
+        "auditedNestedInstance": "I145:13038;454:23164",
+        "showcaseNestedInstance": "I154:12527;454:23164"
+      },
+      "requiredFields": ["actions", "layout", "visibleButtonCount"],
+      "hardRules": [
+        "Only show business-needed actions.",
+        "Hide unused tertiary/single button variants.",
+        "Footer gap is 12."
+      ],
+      "audit": ["visible_button_count", "button_labels_single_line", "no_hidden_variant_leak"]
+    },
+    {
+      "role": "Icon",
+      "semanticUse": ["navigation", "status", "action", "folder", "media"],
+      "preferredSource": "icon_page",
+      "searchTerms": ["图标_关闭", "图标_删除", "图标_放大镜-搜索", "图标_更多", "图标_文件夹", "图标_确认"],
+      "knownNodes": {
+        "iconPage": "11:5069",
+        "iconPolicy": "108:12847"
+      },
+      "requiredFields": ["iconSemantic", "size", "colorRole"],
+      "hardRules": [
+        "Search by semantic meaning.",
+        "Do not hand-draw SVG.",
+        "Do not detach icon instances.",
+        "Do not copy the whole icon page into the business component library."
+      ],
+      "audit": ["semantic_match", "size_match", "no_detach"]
+    },
+    {
+      "role": "ListRow",
+      "semanticUse": ["settings_item", "folder_item", "user_item", "media_item"],
+      "preferredSource": "designer_reference_or_current_master",
+      "searchTerms": ["列表_子项", "List Row", "Row", "Cell", "设置项"],
+      "knownNodes": {
+        "designerReferencePage": "11:26166"
+      },
+      "requiredFields": ["prefix", "title", "subtitle", "trailing", "interaction"],
+      "hardRules": [
+        "Trailing should contain one primary state only.",
+        "Two-line text needs at least 4px visual spacing.",
+        "Do not show checkmarks unless the row is actually selectable."
+      ],
+      "audit": ["text_spacing", "trailing_single_role", "selection_indicator_semantics"]
+    }
+  ],
+  "askUserWhen": [
+    "A required business component cannot be found in master, reference, component sets, icon page, or audited generated instances.",
+    "Two candidate components have conflicting semantics.",
+    "Token JSON conflicts with a newer-looking Figma component style.",
+    "A temporary composition would become a core repeated pattern."
+  ],
+  "fallbackPolicy": {
+    "allowed": "Temporary composition from approved primitives with a component gap note.",
+    "notAllowed": "Creating a new independent visual style or detaching existing components."
+  }
+}

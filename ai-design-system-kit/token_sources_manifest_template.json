@@ -1,0 +1,46 @@
+{
+  "version": "2026-06-28.1",
+  "purpose": "Template for cloud-hosted token JSON source manifest. Every project should fill all five token families before AI generates or repairs UI.",
+  "tokenFamilies": {
+    "system_colors": {
+      "label": "System Colors 颜色",
+      "required": true,
+      "cloudFolder": null,
+      "modes": {
+        "light": null,
+        "dark": null
+      },
+      "localFallbacks": []
+    },
+    "font": {
+      "label": "Font 字号",
+      "required": true,
+      "cloudSource": null,
+      "localFallbacks": []
+    },
+    "spacing": {
+      "label": "Spacing 间距",
+      "required": true,
+      "cloudSource": null,
+      "localFallbacks": []
+    },
+    "corner": {
+      "label": "Corner 圆角",
+      "required": true,
+      "cloudSource": null,
+      "localFallbacks": []
+    },
+    "line": {
+      "label": "Line 描边",
+      "required": true,
+      "cloudSource": null,
+      "localFallbacks": []
+    }
+  },
+  "rules": [
+    "Do not use remembered token values when a required token source is missing.",
+    "Ask the user when any required token family is unavailable.",
+    "Color may contain light and dark mode files but counts as one token family."
+  ]
+}
+

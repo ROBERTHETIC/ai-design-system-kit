@@ -1,0 +1,182 @@
+{
+  "组,卡片_group_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.l}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:3831:11453",
+      "com.figma.scopes": [
+        "CORNER_RADIUS"
+      ]
+    }
+  },
+  "按钮导航栏内子按钮_subtab_btn_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.s}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:3831:11460"
+    }
+  },
+  "按钮导航栏_subtab_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.m}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:3831:11459"
+    }
+  },
+  "吐司_toast_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.l}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:3831:11454"
+    }
+  },
+  "警告提示的圆角_alerts_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.m}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:4495:17445"
+    }
+  },
+  "气泡_popovers_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.m}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:3831:11455"
+    }
+  },
+  "弹窗_dialog_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.l}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:3831:11457"
+    }
+  },
+  "模态弹窗_sheet_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.xxl}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:3831:11456"
+    }
+  },
+  "按钮_btn_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.xs}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:10525:195484"
+    }
+  },
+  "输入框_input_radius": {
+    "$type": "number",
+    "$value": "{ref.radius.xs}",
+    "$extensions": {
+      "com.figma.variableId": "VariableID:18451:7798"
+    }
+  },
+  "ref": {
+    "radius": {
+      "min": {
+        "$type": "number",
+        "$value": 0,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9660",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "xxxs": {
+        "$type": "number",
+        "$value": 2,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:59242",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "xxs": {
+        "$type": "number",
+        "$value": 4,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:59238",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "xs": {
+        "$type": "number",
+        "$value": 8,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9669",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "s": {
+        "$type": "number",
+        "$value": 10,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9670",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "m": {
+        "$type": "number",
+        "$value": 12,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9671",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "l": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9675",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "xl": {
+        "$type": "number",
+        "$value": 20,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9679",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "xxl": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9683",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      },
+      "max": {
+        "$type": "number",
+        "$value": 1000,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15481:9687",
+          "com.figma.scopes": [
+            "CORNER_RADIUS"
+          ]
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "make"
+  }
+}

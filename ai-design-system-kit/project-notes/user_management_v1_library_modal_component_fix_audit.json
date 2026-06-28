@@ -1,0 +1,69 @@
+{
+  "target": {
+    "fileKey": "Shnh7UfyeNJRgop8wQeN90",
+    "wrapperId": "111:22505",
+    "wrapperName": "Generated / User Management / V1 Component-led UX"
+  },
+  "pass": true,
+  "issueCount": 0,
+  "fixSummary": [
+    "Screen / Remove Confirm now uses the library instance `Dialog 弹窗/弹窗` instead of a hand-built overlay and dialog card.",
+    "Bottom Sheet / Invite User and Bottom Sheet / Edit Role now use library `Sheets 模态弹窗` header instances.",
+    "Dialog and sheet footer button labels are set to single-line visible text and use existing button-group/button instances.",
+    "Hidden internal selector, pagination, and unused button variants are filtered by effective visibility and not exposed in the active state."
+  ],
+  "dialogAudit": {
+    "screen": "Screen / Remove Confirm",
+    "dialogId": "145:13038",
+    "mainSet": "Dialog 弹窗/弹窗",
+    "box": { "x": 0, "y": 0, "w": 375, "h": 812 },
+    "layoutPositioning": "ABSOLUTE",
+    "effectiveTexts": [
+      { "name": "Title", "text": "Remove this user?", "rel": { "x": 40, "y": 346, "w": 295, "h": 21 } },
+      { "name": "Description", "text": "Mia Chen will lose access to this media library.", "rel": { "x": 40, "y": 375, "w": 295, "h": 19 } },
+      { "name": "Button Text", "text": "Cancel", "autoResize": "WIDTH_AND_HEIGHT" },
+      { "name": "Label", "text": "Remove", "autoResize": "WIDTH_AND_HEIGHT" }
+    ],
+    "buttonGroup": {
+      "id": "I145:13038;454:23164",
+      "mainSet": "Buttons 按钮/按钮组",
+      "labels": ["Cancel", "Remove"]
+    },
+    "overlaps": []
+  },
+  "sheetAudits": [
+    {
+      "sheet": "Bottom Sheet / Invite User",
+      "sheetId": "116:17420",
+      "headerId": "145:12186",
+      "headerMainSet": "Sheets 模态弹窗",
+      "body": { "id": "116:17950", "y": 56, "h": 344 },
+      "footer": {
+        "id": "116:17951",
+        "y": 400,
+        "h": 72,
+        "labels": ["Cancel", "Send Invite"]
+      },
+      "overlaps": []
+    },
+    {
+      "sheet": "Bottom Sheet / Edit Role",
+      "sheetId": "116:21122",
+      "headerId": "145:12570",
+      "headerMainSet": "Sheets 模态弹窗",
+      "body": { "id": "116:21652", "y": 56, "h": 372 },
+      "footer": {
+        "id": "116:21653",
+        "y": 428,
+        "h": 72,
+        "labels": ["Cancel", "Save Changes"]
+      },
+      "overlaps": []
+    }
+  ],
+  "modalRulesAddedToDocs": [
+    "Bottom-sheet headers should reuse `Sheets 模态弹窗` rather than manual title/close layouts.",
+    "Confirm dialogs should reuse `Dialog 弹窗/弹窗` and `Buttons 按钮/按钮组` rather than manual overlay/card/buttons.",
+    "Modal audits must use effective visibility through ancestors so hidden component variants do not affect active-state checks."
+  ]
+}

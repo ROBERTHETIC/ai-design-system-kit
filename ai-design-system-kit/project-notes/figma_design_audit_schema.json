@@ -1,0 +1,133 @@
+{
+  "version": "2026-06-28.3",
+  "purpose": "Machine-readable review contract for Figma UI drafts. Prefer this JSON-style audit over screenshot-only review.",
+  "scope": [
+    "mobile app screens",
+    "business content area",
+    "bottom sheets",
+    "dialogs",
+    "menus",
+    "settings and permission flows"
+  ],
+  "required_audit": {
+    "document": {
+      "targetNodeId": "",
+      "sourceReferenceNodeIds": [],
+      "generatedNodeId": "",
+      "screenCount": 0,
+      "screenNames": []
+    },
+    "componentUsage": {
+      "totalNodes": 0,
+      "instanceCount": 0,
+      "componentInstanceRatioHint": "High instance count is expected when using reference components. Very low count requires explanation.",
+      "manualControlLayers": [],
+      "detachedComponents": [],
+      "missingRequiredComponents": []
+    },
+    "placement": {
+      "screenRoleMap": [],
+      "businessContentOnlyModified": true,
+      "phoneInternalAnnotations": [],
+      "misplacedRequirements": []
+    },
+    "layoutGroups": {
+      "screenShell": {
+        "missingNavbar": [],
+        "missingHomeIndicator": [],
+        "missingBody": [],
+        "unexpectedNavigationChanges": []
+      },
+      "bottomSheet": {
+        "missingHeader": [],
+        "missingBody": [],
+        "missingFooter": [],
+        "floatingButtons": [],
+        "titleDividerMisuse": []
+      },
+      "form": {
+        "missingFieldBlocks": [],
+        "badLabelFieldGap": [],
+        "badFieldGroupGap": [],
+        "helperTextOverlaps": []
+      },
+      "listRow": {
+        "missingContentStack": [],
+        "missingTrailingZone": [],
+        "titleSubtitleTooTight": [],
+        "trailingCollision": []
+      }
+    },
+    "tokens": {
+      "expectedTokenFacts": {
+        "buttonRadius": 1000,
+        "buttonStroke": 0,
+        "buttonMinHeight": 48,
+        "sheetRadius": 24,
+        "dialogRadius": 16,
+        "inputRadius": 16,
+        "buttonTextPaddingX": 16,
+        "buttonGap": 12,
+        "modalPadding": 24,
+        "lightBrand": "#005D8E",
+        "darkBrand": "#008CD6",
+        "lightDanger": "#F05049",
+        "darkDanger": "#DB5953",
+        "fontFallback": "Inter"
+      },
+      "unexpectedColors": [],
+      "hardcodedVisualStyles": [],
+      "button": {
+        "badRadius": [],
+        "badHeight": [],
+        "badStroke": [],
+        "overflowLabels": []
+      },
+      "font": {
+        "unavailableFonts": [],
+        "interFallbackUsed": [],
+        "negativeLetterSpacing": []
+      }
+    },
+    "geometry": {
+      "screenOverlaps": [],
+      "textOverlaps": [],
+      "shapeTextOverlaps": [],
+      "childOverflow": [],
+      "misalignedRows": []
+    },
+    "stateCoverage": {
+      "defaultState": false,
+      "emptyState": false,
+      "loadingState": false,
+      "errorState": false,
+      "pdfAcceptanceCriteriaMapped": []
+    },
+    "regressionGuards": {
+      "v4LeakOrTempLayer": [],
+      "unexpectedStandaloneButtons": [],
+      "unknownIcons": [],
+      "copiedWholePageWithoutReason": []
+    }
+  },
+  "pass_conditions": [
+    "screenOverlaps must be empty",
+    "textOverlaps must be empty except intentional modal overlay with a visible surface or mask",
+    "phoneInternalAnnotations must be empty",
+    "unexpectedColors must be empty or explicitly justified by token name",
+    "bottom sheets must have Header, Body, and Footer groups",
+    "forms must use Field Block grouping",
+    "list rows must separate content and trailing areas",
+    "standard buttons must use radius 1000, stroke 0, and 48px height unless source component differs",
+    "if a required component does not exist, the missing component must be documented instead of hand-drawn"
+  ],
+  "review_order": [
+    "page responsibility and requirement placement",
+    "component mapping",
+    "layout grouping",
+    "token and font usage",
+    "geometry and overlap",
+    "state coverage",
+    "screenshot only as optional manual sanity check, never as the primary audit"
+  ]
+}

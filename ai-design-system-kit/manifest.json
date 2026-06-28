@@ -1,0 +1,68 @@
+{
+  "version": "2026-06-28.13",
+  "title": "AI Design System Kit",
+  "purpose": "Progressive-disclosure documentation and Figma showcase for stable AI-assisted UI generation.",
+  "entrypoint": "README.md",
+  "github": {
+    "recommendedRepositoryName": "ai-design-system-kit",
+    "defaultBranch": "main",
+    "rawManifestTemplate": "https://raw.githubusercontent.com/{owner}/ai-design-system-kit/main/manifest.json",
+    "readingRule": "Give Codex the raw manifest URL first, then read only files listed by task_type."
+  },
+  "figma": {
+    "fileKey": "Shnh7UfyeNJRgop8wQeN90",
+    "designSystemPage": "AI Design System / Components 原样组件库",
+    "showcaseNodeId": "154:12274",
+    "showcaseUrl": "https://www.figma.com/design/Shnh7UfyeNJRgop8wQeN90/Untitled?node-id=154-12274"
+  },
+  "readByTaskType": {
+    "new_ui": ["CONSTITUTION.md", "00_task_intake_and_generation_protocol.md", "08_source_binding_protocol.md", "source_binding_template.json", "project_binding_fp8_media_library.json", "09_token_json_source_contract.md", "token_sources_manifest_template.json", "token_sources_fp8_media_library.json", "02_design_rules_contract.md", "03_component_decision_matrix.md", "07_component_source_map_and_search_protocol.md", "component_registry.json", "04_figma_execution_protocol.md"],
+    "repair_ui": ["CONSTITUTION.md", "08_source_binding_protocol.md", "project_binding_fp8_media_library.json", "09_token_json_source_contract.md", "token_sources_fp8_media_library.json", "02_design_rules_contract.md", "07_component_source_map_and_search_protocol.md", "component_registry.json", "04_figma_execution_protocol.md", "05_audit_and_stability_checklist.md"],
+    "audit_ui": ["05_audit_and_stability_checklist.md"],
+    "cloud_handoff": ["README.md", "CONSTITUTION.md", "manifest.json", "01_progressive_disclosure_cloud_playbook.md", "10_github_progressive_disclosure_guide.md"],
+    "interview_showcase": ["06_interview_showcase_story.md"]
+  },
+  "linkedProjectDocs": [
+    "project-notes/figma_component_layout_system.md",
+    "project-notes/figma_icon_usage_policy.md",
+    "project-notes/figma_design_audit_schema.json",
+    "project-notes/user_management_v1_library_modal_component_fix_audit.json",
+    "project-notes/figma_design_system_showcase_audit.json"
+  ],
+  "constitution": {
+    "file": "CONSTITUTION.md",
+    "priority": "highest_after_current_user_request",
+    "mustReadBefore": ["new_ui", "repair_ui", "cloud_handoff"]
+  },
+  "componentSourceProtocol": {
+    "file": "07_component_source_map_and_search_protocol.md",
+    "registry": "component_registry.json",
+    "mustReadBefore": ["new_ui", "repair_ui"],
+    "askUserWhenComponentNotFound": true
+  },
+  "projectSourceBinding": {
+    "protocol": "08_source_binding_protocol.md",
+    "template": "source_binding_template.json",
+    "currentDefaultBinding": "project_binding_fp8_media_library.json",
+    "rule": "Do not hardcode project-specific Figma node IDs in generic rules. New projects must create their own binding."
+  },
+  "tokenSourceContract": {
+    "file": "09_token_json_source_contract.md",
+    "template": "token_sources_manifest_template.json",
+    "currentDefaultManifest": "token_sources_fp8_media_library.json",
+    "tokenRoot": "design-tokens/",
+    "requiredFamilies": ["system_colors", "font", "spacing", "corner", "line"],
+    "rule": "All five token families must be declared before precise UI generation. Cloud URLs are preferred; local paths are fallback only."
+  },
+  "githubProgressiveDisclosure": {
+    "file": "10_github_progressive_disclosure_guide.md",
+    "recommendedEntrypoint": "manifest.json",
+    "rule": "Give Codex the manifest raw URL and require task_type-based reading. Do not ask Codex to read the whole repository."
+  },
+  "rules": [
+    "Read only the minimum document set required by task type.",
+    "Use Figma master pages, token JSON, and existing component instances as source of truth.",
+    "Do not detach existing components.",
+    "Audit structure, not screenshots only."
+  ]
+}

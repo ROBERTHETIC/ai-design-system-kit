@@ -1,0 +1,92 @@
+{
+  "version": "2026-06-28.1",
+  "projectId": "fp8_media_library",
+  "projectName": "FP8 Media Library / User Management",
+  "projectMode": "reference_based",
+  "status": "active_project_binding",
+  "figma": {
+    "fileKey": "Shnh7UfyeNJRgop8wQeN90",
+    "mainWorkingPage": { "name": "Vibe", "nodeId": "0:1" },
+    "generatedArea": {
+      "name": "Generated",
+      "nodeId": "4:4971",
+      "required": true
+    },
+    "masterReference": {
+      "name": "User-selected master or current task master",
+      "nodeId": null,
+      "required": false,
+      "preserve": ["navigation", "safe_area", "tabs", "page_margins", "type_hierarchy", "color_mode"],
+      "notes": "For each new task, user-selected master overrides this default."
+    },
+    "designerReferences": [
+      {
+        "name": "媒体库管理&设置",
+        "nodeId": "11:26166",
+        "role": "designer_reference",
+        "useFor": ["layout_density", "settings_patterns", "modal_patterns", "form_spacing"]
+      }
+    ],
+    "componentSources": [
+      {
+        "name": "AI Design System / Components 原样组件库",
+        "nodeId": "103:11218",
+        "role": "component_showcase_and_rules"
+      },
+      {
+        "name": "AI Design System Kit / Stable Generation System",
+        "nodeId": "154:12274",
+        "role": "method_showcase"
+      }
+    ],
+    "iconSources": [
+      {
+        "name": "icon",
+        "nodeId": "11:5069",
+        "role": "icon_source_of_truth"
+      }
+    ],
+    "auditedGeneratedSources": [
+      {
+        "name": "Generated / User Management / V1 Component-led UX",
+        "nodeId": "111:22505",
+        "role": "audited_generated_reference",
+        "audit": "../user_management_v1_library_modal_component_fix_audit.json"
+      }
+    ]
+  },
+  "tokens": {
+    "system_colors": [
+      "/Users/robert/Downloads/飞书20260627-231541/System Colors 颜色/eufy_light.tokens.json",
+      "/Users/robert/Downloads/飞书20260627-231541/System Colors 颜色/eufy_dark.tokens.json"
+    ],
+    "font": ["/Users/robert/Downloads/飞书20260627-231541/Font 字号/ds.tokens.json"],
+    "spacing": ["/Users/robert/Downloads/飞书20260627-231541/Spacing 间距/eufy.tokens.json"],
+    "corner": ["/Users/robert/Downloads/飞书20260627-231541/Corner 圆角/eufy.tokens.json"],
+    "line": ["/Users/robert/Downloads/飞书20260627-231541/Line 描边/eufy.tokens.json"]
+  },
+  "tokenManifest": {
+    "source": "token_sources_fp8_media_library.json",
+    "cloudSource": null,
+    "requiredFamilies": ["system_colors", "font", "spacing", "corner", "line"],
+    "allRequiredFamiliesDeclared": true,
+    "cloudUploadPending": true
+  },
+  "componentRegistry": {
+    "genericRegistry": "component_registry.json",
+    "projectSpecificRegistry": "component_registry.json"
+  },
+  "fallbackPolicy": {
+    "askUserWhenMissingCoreComponent": true,
+    "allowTemporaryComposition": true,
+    "requiresGapNote": true,
+    "doNotCreateIndependentVisualStyle": true
+  },
+  "knownGaps": [
+    "Some component nodes are inferred from audited instances and should be revalidated when the Figma file changes.",
+    "Future projects must create their own project binding instead of reusing FP8 node IDs."
+  ],
+  "handoffNotes": [
+    "This binding is project-specific. Do not treat these node IDs as universal defaults."
+  ]
+}

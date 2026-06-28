@@ -1,0 +1,3825 @@
+{
+  "背景色": {
+    "bg_primary": {
+      "$type": "color",
+      "$value": "{ref.white.96}",
+      "$description": "最低层级背景色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:3:5643",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "bg_secondary": {
+      "$type": "color",
+      "$value": "{ref.white.100}",
+      "$description": "第二层级背景色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:151",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "bg_tertiary": {
+      "$type": "color",
+      "$value": "{ref.white.92}",
+      "$description": "第三层级背景色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:157",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "bg_body_primary": {
+      "$type": "color",
+      "$value": "{ref.white.96}",
+      "$description": "容器第二层级背景色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:166",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "bg_body_secondary": {
+      "$type": "color",
+      "$value": "{ref.white.100}",
+      "$description": "容器第一层级背景色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:160",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "bg_body_glass_primary": {
+      "$type": "color",
+      "$value": "{ref.white.100}",
+      "$description": "容器第一层级背景色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:23371:20717",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "bg_body_glass_secondary": {
+      "$type": "color",
+      "$value": "{ref.white.44_opaque}",
+      "$description": "容器第一层级背景色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:23371:20720",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "bg_floating": {
+      "$type": "color",
+      "$value": "{ref.white.100}",
+      "$description": "悬浮层颜色，用于气泡、snack bar 这类颜色和组颜色相同的颜色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:14142:84249",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    }
+  },
+  "前景色": {
+    "fg_primary": {
+      "$type": "color",
+      "$value": "{ref.black.12}",
+      "$description": "用于正文、主要说明",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:179",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_secondary": {
+      "$type": "color",
+      "$value": "{ref.black.40}",
+      "$description": "用于辅助说明",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:187",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_tertiary": {
+      "$type": "color",
+      "$value": "{ref.white.60}",
+      "$description": "用于占位符、禁用、固有元素",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:191",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_quaternary": {
+      "$type": "color",
+      "$value": "{ref.white.76}",
+      "$description": "用于禁用",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:195",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_white": {
+      "$type": "color",
+      "$value": "{ref.white.100}",
+      "$description": "用于不随亮暗色改变的元素",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:198",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_black": {
+      "$type": "color",
+      "$value": "{ref.black.0}",
+      "$description": "用于不随亮暗色改变的元素",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:11093:2120",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_primary_opaque": {
+      "$type": "color",
+      "$value": "{ref.black.88_opaque}",
+      "$description": "用于非控件背景色场景下的透明度版本",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6:208",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_secondary_opaque": {
+      "$type": "color",
+      "$value": "{ref.black.60_opaque}",
+      "$description": "用于非控件背景色场景下的透明度版本",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:7:156",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_tertiary_opaque": {
+      "$type": "color",
+      "$value": "{ref.black.40_opaque}",
+      "$description": "用于非控件背景色场景下的透明度版本",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:7:160",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fg_quaternary-opaque": {
+      "$type": "color",
+      "$value": "{ref.black.24_opaque}",
+      "$description": "用于非控件背景色场景下的透明度版本",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:7:164",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "TEXT_FILL",
+          "STROKE"
+        ]
+      }
+    }
+  },
+  "填充色": {
+    "fill_Toast": {
+      "$type": "color",
+      "$value": "{ref.black.85_opaque}",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:7:166",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ]
+      }
+    },
+    "fill_mask": {
+      "$type": "color",
+      "$value": "{ref.black.60_opaque}",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:8:152",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ]
+      }
+    },
+    "fill_primary": {
+      "$type": "color",
+      "$value": "{ref.black.10_opaque}",
+      "$description": "用于分割线",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:8:156",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fill_secondary": {
+      "$type": "color",
+      "$value": "{ref.black.8_opaque}",
+      "$description": "用于控件槽（如开关槽、进度条槽）",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:9:164",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fill_tertiary": {
+      "$type": "color",
+      "$value": "{ref.black.4_opaque}",
+      "$description": "用于次按钮颜色",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:9:168",
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL",
+          "STROKE"
+        ]
+      }
+    },
+    "fill_active": {
+      "$type": "color",
+      "$value": "{ref.black.8_opaque}",
+      "$description": "用于容器控件的点击态变化",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2007:5771",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ]
+      }
+    }
+  },
+  "品牌色": {
+    "前景": {
+      "brand_fg_primary": {
+        "$type": "color",
+        "$value": "{ref.brand.100}",
+        "$description": "用于正文、主要说明",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:95:4322",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fg_secondary": {
+        "$type": "color",
+        "$value": "{ref.brand.60}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:95:4321",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fg_tertiary": {
+        "$type": "color",
+        "$value": "{ref.brand.40}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:95:4320",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fg_quaternary": {
+        "$type": "color",
+        "$value": "{ref.brand.24}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:95:4319",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fg_primary_opaque": {
+        "$type": "color",
+        "$value": "{ref.brand.100}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:62:856",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fg_secondary_opaque": {
+        "$type": "color",
+        "$value": "{ref.brand.60_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:95:4257",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fg_tertiary_opaque": {
+        "$type": "color",
+        "$value": "{ref.brand.40_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:95:4261",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fg_quarternary_opaque": {
+        "$type": "color",
+        "$value": "{ref.brand.24_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:95:4265",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      }
+    },
+    "填充": {
+      "brand_fill_primary": {
+        "$type": "color",
+        "$value": "{ref.brand.10_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13325:19791",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fill_secondary": {
+        "$type": "color",
+        "$value": "{ref.brand.8_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13325:19792",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      },
+      "brand_fill_tertiary": {
+        "$type": "color",
+        "$value": "{ref.brand.4_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:13325:19793",
+          "com.figma.scopes": [
+            "ALL_FILLS",
+            "STROKE"
+          ]
+        }
+      }
+    }
+  },
+  "功能色": {
+    "function_success": {
+      "fg_primary": {
+        "$type": "color",
+        "$value": "{ref.green.L92}",
+        "$description": "成功",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:62:854",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "fg_secondary": {
+        "$type": "color",
+        "$value": "{ref.green.L56}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9951",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary": {
+        "$type": "color",
+        "$value": "{ref.green.L44}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9950",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary": {
+        "$type": "color",
+        "$value": "{ref.green.L26}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9957",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_primary_opaque": {
+        "$type": "color",
+        "$value": "{ref.green.L92}",
+        "$description": "链接色、提示色",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9954",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary_opaque": {
+        "$type": "color",
+        "$value": "{ref.green.L82_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9959",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary_opaque": {
+        "$type": "color",
+        "$value": "{ref.green.L69_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9958",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary_opaque": {
+        "$type": "color",
+        "$value": "{ref.green.L46_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9956",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_primary": {
+        "$type": "color",
+        "$value": "{ref.green.L32_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9955",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_secondary": {
+        "$type": "color",
+        "$value": "{ref.green.L24_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9953",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_tertiary": {
+        "$type": "color",
+        "$value": "{ref.green.L14_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9952",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      }
+    },
+    "function_info": {
+      "fg_primary": {
+        "$type": "color",
+        "$value": "{ref.Blue.L70}",
+        "$description": "链接色、提示色",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:62:855",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary": {
+        "$type": "color",
+        "$value": "{ref.Blue.L52}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10363",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary": {
+        "$type": "color",
+        "$value": "{ref.Blue.L43}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10361",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary": {
+        "$type": "color",
+        "$value": "{ref.Blue.L31}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10359",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_primary_opaque": {
+        "$type": "color",
+        "$value": "{ref.Blue.L70}",
+        "$description": "链接色、提示色",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10367",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary_opaque": {
+        "$type": "color",
+        "$value": "{ref.Blue.L74_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10357",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary_opaque": {
+        "$type": "color",
+        "$value": "{ref.Blue.L61_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10356",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary_opaque": {
+        "$type": "color",
+        "$value": "{ref.Blue.L44_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10355",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_primary": {
+        "$type": "color",
+        "$value": "{ref.Blue.L28_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10354",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_secondary": {
+        "$type": "color",
+        "$value": "{ref.Blue.L20_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10360",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_tertiary": {
+        "$type": "color",
+        "$value": "{ref.Blue.L11_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10362",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      }
+    },
+    "function_error": {
+      "fg_primary": {
+        "$type": "color",
+        "$value": "{ref.red.L70}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10264",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary": {
+        "$type": "color",
+        "$value": "{ref.red.L51}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10263",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary": {
+        "$type": "color",
+        "$value": "{ref.red.L41}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10262",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary": {
+        "$type": "color",
+        "$value": "{ref.red.L29}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10261",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_primary_opaque": {
+        "$type": "color",
+        "$value": "{ref.red.L70}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35308",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary_opaque": {
+        "$type": "color",
+        "$value": "{ref.red.L75_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35342",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary_opaque": {
+        "$type": "color",
+        "$value": "{ref.red.L60_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35346",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary_opaque": {
+        "$type": "color",
+        "$value": "{ref.red.L44_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35349",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_primary": {
+        "$type": "color",
+        "$value": "{ref.red.L20_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10200",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_secondary": {
+        "$type": "color",
+        "$value": "{ref.red.L16_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10199",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_tertiary": {
+        "$type": "color",
+        "$value": "{ref.red.L8_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10198",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      }
+    },
+    "function_warning": {
+      "fg_primary": {
+        "$type": "color",
+        "$value": "{ref.orange.L85}",
+        "$description": "警告",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:62:853",
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE"
+          ]
+        }
+      },
+      "fg_secondary": {
+        "$type": "color",
+        "$value": "{ref.orange.L74}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10027",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary": {
+        "$type": "color",
+        "$value": "{ref.orange.L56}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10024",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary": {
+        "$type": "color",
+        "$value": "{ref.orange.L37}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10025",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_primary_opaque": {
+        "$type": "color",
+        "$value": "{ref.orange.L85}",
+        "$description": "链接色、提示色",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10023",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary_opaque": {
+        "$type": "color",
+        "$value": "{ref.orange.L87_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10022",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary_opaque": {
+        "$type": "color",
+        "$value": "{ref.orange.L66_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10030",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary_opaque": {
+        "$type": "color",
+        "$value": "{ref.orange.L45_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10026",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_primary": {
+        "$type": "color",
+        "$value": "{ref.orange.L32_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10031",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_secondary": {
+        "$type": "color",
+        "$value": "{ref.orange.L25_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10029",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_tertiary": {
+        "$type": "color",
+        "$value": "{ref.orange.L15_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10028",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      }
+    },
+    "function_note": {
+      "fg_primary": {
+        "$type": "color",
+        "$value": "{ref.yellow.L94}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64751",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary": {
+        "$type": "color",
+        "$value": "{ref.yellow.L78}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64752",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary": {
+        "$type": "color",
+        "$value": "{ref.yellow.L70}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64753",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary": {
+        "$type": "color",
+        "$value": "{ref.yellow.L56}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64754",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_primary_opaque": {
+        "$type": "color",
+        "$value": "{ref.yellow.L94}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9973",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_secondary_opaque": {
+        "$type": "color",
+        "$value": "{ref.yellow.L82_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9972",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_tertiary_opaque": {
+        "$type": "color",
+        "$value": "{ref.yellow.L73_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9970",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fg_quaternary_opaque": {
+        "$type": "color",
+        "$value": "{ref.yellow.L58_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9971",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_primary": {
+        "$type": "color",
+        "$value": "{ref.yellow.L32_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10210",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_secondary": {
+        "$type": "color",
+        "$value": "{ref.yellow.L26_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10209",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "fill_tertiary": {
+        "$type": "color",
+        "$value": "{ref.yellow.L18_opaque}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10208",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      }
+    }
+  },
+  "ref": {
+    "blue_grey": {
+      "8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 1,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20655"
+        }
+      },
+      "12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.11372549086809158,
+            0.1411764770746231
+          ],
+          "alpha": 1,
+          "hex": "#1A1D24"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20659"
+        }
+      },
+      "24": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.23529411852359772,
+            0.27843138575553894
+          ],
+          "alpha": 1,
+          "hex": "#363C47"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20662"
+        }
+      },
+      "30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2705882489681244,
+            0.2980392277240753,
+            0.34117648005485535
+          ],
+          "alpha": 1,
+          "hex": "#454C57"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20665"
+        }
+      },
+      "40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3686274588108063,
+            0.3960784375667572,
+            0.43921568989753723
+          ],
+          "alpha": 1,
+          "hex": "#5E6570"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20668"
+        }
+      },
+      "44": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.42352941632270813,
+            0.4431372582912445,
+            0.47843137383461
+          ],
+          "alpha": 1,
+          "hex": "#6C717A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20671"
+        }
+      },
+      "60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5882353186607361,
+            0.6078431606292725,
+            0.6392157077789307
+          ],
+          "alpha": 1,
+          "hex": "#969BA3"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20674"
+        }
+      },
+      "76": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7529411911964417,
+            0.7686274647712708,
+            0.800000011920929
+          ],
+          "alpha": 1,
+          "hex": "#C0C4CC"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20677"
+        }
+      },
+      "84": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8274509906768799,
+            0.8392156958580017,
+            0.8588235378265381
+          ],
+          "alpha": 1,
+          "hex": "#D3D6DB"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20680"
+        }
+      },
+      "92": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9137254953384399,
+            0.9372549057006836,
+            0.9607843160629272
+          ],
+          "alpha": 1,
+          "hex": "#E9EFF5"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20683"
+        }
+      },
+      "96": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9372549057006836,
+            0.9607843160629272,
+            0.9843137264251709
+          ],
+          "alpha": 1,
+          "hex": "#EFF5FB"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20686"
+        }
+      },
+      "94_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 0.9399999976158142,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20690"
+        }
+      },
+      "66_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 0.6600000262260437,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20693"
+        }
+      },
+      "44_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 0.4399999976158142,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20696"
+        }
+      },
+      "24_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 0.23999999463558197,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20700"
+        }
+      },
+      "10_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20703"
+        }
+      },
+      "8_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 0.07999999821186066,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20706"
+        }
+      },
+      "4_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.07450980693101883,
+            0.10196078568696976
+          ],
+          "alpha": 0.03999999910593033,
+          "hex": "#0F131A"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23345:20709"
+        }
+      }
+    },
+    "black": {
+      "0": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 1,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:80360",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "8": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0784313753247261,
+            0.0784313753247261,
+            0.0784313753247261
+          ],
+          "alpha": 1,
+          "hex": "#141414"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80132",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "12": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.12156862765550613,
+            0.12156862765550613,
+            0.12156862765550613
+          ],
+          "alpha": 1,
+          "hex": "#1F1F1F"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71616",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "24": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.239215686917305,
+            0.239215686917305,
+            0.239215686917305
+          ],
+          "alpha": 1,
+          "hex": "#3D3D3D"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80136",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "30": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3019607961177826,
+            0.3019607961177826,
+            0.3019607961177826
+          ],
+          "alpha": 1,
+          "hex": "#4D4D4D"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80120",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4000000059604645,
+            0.4000000059604645,
+            0.4000000059604645
+          ],
+          "alpha": 1,
+          "hex": "#666666"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71620",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "44": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.43921568989753723,
+            0.43921568989753723,
+            0.43921568989753723
+          ],
+          "alpha": 1,
+          "hex": "#707070"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80124",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "95_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.239215686917305,
+            0.239215686917305,
+            0.239215686917305
+          ],
+          "alpha": 0.949999988079071,
+          "hex": "#3D3D3D"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80245",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "88_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.8799999952316284,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:80356",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "85_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.8500000238418579,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:9662",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "60_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.6000000238418579,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:80422",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "40_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.4000000059604645,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:80426",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "24_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.23999999463558197,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:80430",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "10_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:15425",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "8_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.07999999821186066,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:15429",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "4_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.03999999910593033,
+          "hex": "#000000"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:15433",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "white": {
+      "60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6000000238418579,
+            0.6000000238418579,
+            0.6000000238418579
+          ],
+          "alpha": 1,
+          "hex": "#999999"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:78896",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "76": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7607843279838562,
+            0.7607843279838562,
+            0.7607843279838562
+          ],
+          "alpha": 1,
+          "hex": "#C2C2C2"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:79167",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "84": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8392156958580017,
+            0.8392156958580017,
+            0.8392156958580017
+          ],
+          "alpha": 1,
+          "hex": "#D6D6D6"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80128",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "92": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9215686321258545,
+            0.9215686321258545,
+            0.9215686321258545
+          ],
+          "alpha": 1,
+          "hex": "#EBEBEB"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:58888",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "96": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.9607843160629272,
+            0.9607843160629272
+          ],
+          "alpha": 1,
+          "hex": "#F5F5F5"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:62521",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:80364",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "84_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.8399999737739563,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:79133",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "60_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.6000000238418579,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27128:4406",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "44_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.4399999976158142,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:69507",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "30_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.30000001192092896,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:79137",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "20_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.20000000298023224,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:23371:20713",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "12_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.11999999731779099,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80140",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "10_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80144",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "8_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 0.07999999821186066,
+          "hex": "#FFFFFF"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80148",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "yellow": {
+      "L94": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.7192156910896301,
+            0.054901961237192154
+          ],
+          "alpha": 1,
+          "hex": "#F5B70E"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80171",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L78": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.7686274647712708,
+            0.21176470816135406
+          ],
+          "alpha": 1,
+          "hex": "#F7C436"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64788",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9803921580314636,
+            0.7960784435272217,
+            0.29411765933036804
+          ],
+          "alpha": 1,
+          "hex": "#FACB4B"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64784",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L56": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9803921580314636,
+            0.8352941274642944,
+            0.4313725531101227
+          ],
+          "alpha": 1,
+          "hex": "#FAD56E"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64783",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D90": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.6745098233222961,
+            0.054901961237192154
+          ],
+          "alpha": 1,
+          "hex": "#E5AC0E"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13008",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D79": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7921568751335144,
+            0.5921568870544434,
+            0.0470588244497776
+          ],
+          "alpha": 1,
+          "hex": "#CA970C"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13007",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D59": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5921568870544434,
+            0.4470588266849518,
+            0.03529411926865578
+          ],
+          "alpha": 1,
+          "hex": "#977209"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13006",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D31": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.30588236451148987,
+            0.22745098173618317,
+            0.019607843831181526
+          ],
+          "alpha": 1,
+          "hex": "#4E3A05"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13005",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L82_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.7176470756530762,
+            0.054901961237192154
+          ],
+          "alpha": 0.8199999928474426,
+          "hex": "#F5B70E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10378",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L73_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.7176470756530762,
+            0.054901961237192154
+          ],
+          "alpha": 0.7300000190734863,
+          "hex": "#F5B70E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10377",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L58_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.7176470756530762,
+            0.054901961237192154
+          ],
+          "alpha": 0.5799999833106995,
+          "hex": "#F5B70E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10376",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L32_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.7176470756530762,
+            0.054901961237192154
+          ],
+          "alpha": 0.3199999928474426,
+          "hex": "#F5B70E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64780",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L26_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.7176470756530762,
+            0.054901961237192154
+          ],
+          "alpha": 0.25999999046325684,
+          "hex": "#F5B70E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64779",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L18_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843160629272,
+            0.7176470756530762,
+            0.054901961237192154
+          ],
+          "alpha": 0.18000000715255737,
+          "hex": "#F5B70E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64785",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D88_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.6745098233222961,
+            0.054901961237192154
+          ],
+          "alpha": 0.8799999952316284,
+          "hex": "#E5AC0E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13024",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D66_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.6745098233222961,
+            0.054901961237192154
+          ],
+          "alpha": 0.6600000262260437,
+          "hex": "#E5AC0E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13022",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D34_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.6745098233222961,
+            0.054901961237192154
+          ],
+          "alpha": 0.3400000035762787,
+          "hex": "#E5AC0E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13027",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D24_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.6745098233222961,
+            0.054901961237192154
+          ],
+          "alpha": 0.23999999463558197,
+          "hex": "#E5AC0E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13025",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D19_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.6745098233222961,
+            0.054901961237192154
+          ],
+          "alpha": 0.1899999976158142,
+          "hex": "#E5AC0E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13026",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D12_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392217636108,
+            0.6745098233222961,
+            0.054901961237192154
+          ],
+          "alpha": 0.11999999731779099,
+          "hex": "#E5AC0E"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:13023",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "Blue": {
+      "L70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392277240753,
+            0.6352941393852234,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#4CA2FF"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80181",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L52": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.48235294222831726,
+            0.729411780834198,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#7BBAFF"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10272",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L43": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.572549045085907,
+            0.7764706015586853,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#92C6FF"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值的S 值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10281",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L31": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6901960968971252,
+            0.8392156958580017,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#B0D6FF"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10284",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D88": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.5333333611488342,
+            0.8784313797950745
+          ],
+          "alpha": 1,
+          "hex": "#3688E0"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16768",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D74": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1764705926179886,
+            0.4470588266849518,
+            0.7372549176216125
+          ],
+          "alpha": 1,
+          "hex": "#2D72BC"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16767",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D62": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.14901961386203766,
+            0.37254902720451355,
+            0.615686297416687
+          ],
+          "alpha": 1,
+          "hex": "#265F9D"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16766",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D42": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.2549019753932953,
+            0.42352941632270813
+          ],
+          "alpha": 1,
+          "hex": "#1A416C"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16765",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D84_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.5333333611488342,
+            0.8784313797950745
+          ],
+          "alpha": 0.8399999737739563,
+          "hex": "#3688E0"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16772",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L74_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392277240753,
+            0.6352941393852234,
+            1
+          ],
+          "alpha": 0.7400000095367432,
+          "hex": "#4CA2FF"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10294",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D70_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.5333333611488342,
+            0.8784313797950745
+          ],
+          "alpha": 0.699999988079071,
+          "hex": "#3688E0"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16776",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L61_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392277240753,
+            0.6352941393852234,
+            1
+          ],
+          "alpha": 0.6100000143051147,
+          "hex": "#4CA2FF"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10292",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D48_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.5333333611488342,
+            0.8784313797950745
+          ],
+          "alpha": 0.47999998927116394,
+          "hex": "#3688E0"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16780",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L44_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392277240753,
+            0.6352941393852234,
+            1
+          ],
+          "alpha": 0.4399999976158142,
+          "hex": "#4CA2FF"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10293",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D29_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.5333333611488342,
+            0.8784313797950745
+          ],
+          "alpha": 0.28999999165534973,
+          "hex": "#3688E0"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16784",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L28_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392277240753,
+            0.6352941393852234,
+            1
+          ],
+          "alpha": 0.2800000011920929,
+          "hex": "#4CA2FF"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10326",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D23_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.5333333611488342,
+            0.8784313797950745
+          ],
+          "alpha": 0.23000000417232513,
+          "hex": "#3688E0"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16788",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L20_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392277240753,
+            0.6352941393852234,
+            1
+          ],
+          "alpha": 0.20000000298023224,
+          "hex": "#4CA2FF"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10329",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D17_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470816135406,
+            0.5333333611488342,
+            0.8784313797950745
+          ],
+          "alpha": 0.17000000178813934,
+          "hex": "#3688E0"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16792",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L11_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392277240753,
+            0.6352941393852234,
+            1
+          ],
+          "alpha": 0.10999999940395355,
+          "hex": "#4CA2FF"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10332",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "green": {
+      "L92": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.7411764860153198,
+            0.3450980484485626
+          ],
+          "alpha": 1,
+          "hex": "#0FBD58"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80185",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L56": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.33725491166114807,
+            0.7686274647712708,
+            0.5254902243614197
+          ],
+          "alpha": 1,
+          "hex": "#56C486"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9890",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L44": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4470588266849518,
+            0.800000011920929,
+            0.6000000238418579
+          ],
+          "alpha": 1,
+          "hex": "#72CC99"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9913",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L26": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6352941393852234,
+            0.8588235378265381,
+            0.7333333492279053
+          ],
+          "alpha": 1,
+          "hex": "#A2DBBB"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9917",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D72": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.027450980618596077,
+            0.7215686440467834,
+            0.3176470696926117
+          ],
+          "alpha": 1,
+          "hex": "#07B851"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12957",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D61": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0235294122248888,
+            0.6078431606292725,
+            0.2666666805744171
+          ],
+          "alpha": 1,
+          "hex": "#069B44"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12956",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D49": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.019607843831181526,
+            0.4901960790157318,
+            0.21568627655506134
+          ],
+          "alpha": 1,
+          "hex": "#057D37"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12955",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D29": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.0117647061124444,
+            0.29019609093666077,
+            0.125490203499794
+          ],
+          "alpha": 1,
+          "hex": "#034A20"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12954",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L82_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.7411764860153198,
+            0.3450980484485626
+          ],
+          "alpha": 0.8199999928474426,
+          "hex": "#0FBD58"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9909",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D84_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.027450980618596077,
+            0.7215686440467834,
+            0.3176470696926117
+          ],
+          "alpha": 0.8399999737739563,
+          "hex": "#07B851"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12961"
+        }
+      },
+      "L69_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.7411764860153198,
+            0.3450980484485626
+          ],
+          "alpha": 0.6899999976158142,
+          "hex": "#0FBD58"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9908",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D68_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.027450980618596077,
+            0.7215686440467834,
+            0.3176470696926117
+          ],
+          "alpha": 0.6800000071525574,
+          "hex": "#07B851"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12965",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L46_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.7411764860153198,
+            0.3450980484485626
+          ],
+          "alpha": 0.46000000834465027,
+          "hex": "#0FBD58"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9907",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D40_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.027450980618596077,
+            0.7215686440467834,
+            0.3176470696926117
+          ],
+          "alpha": 0.4000000059604645,
+          "hex": "#07B851"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12969",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L32_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.7411764860153198,
+            0.3450980484485626
+          ],
+          "alpha": 0.3199999928474426,
+          "hex": "#0FBD58"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9921",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D28_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.027450980618596077,
+            0.7215686440467834,
+            0.3176470696926117
+          ],
+          "alpha": 0.2800000011920929,
+          "hex": "#07B851"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12973",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L24_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.7411764860153198,
+            0.3450980484485626
+          ],
+          "alpha": 0.23999999463558197,
+          "hex": "#0FBD58"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9925",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D22_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.027450980618596077,
+            0.7215686440467834,
+            0.3176470696926117
+          ],
+          "alpha": 0.2199999988079071,
+          "hex": "#07B851"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12977",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D15_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.027450980618596077,
+            0.7215686440467834,
+            0.3176470696926117
+          ],
+          "alpha": 0.15000000596046448,
+          "hex": "#07B851"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27670:12981",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L14_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.05882352963089943,
+            0.7411764860153198,
+            0.3450980484485626
+          ],
+          "alpha": 0.14000000059604645,
+          "hex": "#0FBD58"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:9928",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "orange": {
+      "L85": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.5921568870544434,
+            0.14509804546833038
+          ],
+          "alpha": 1,
+          "hex": "#F79725"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80175",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L74": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9725490212440491,
+            0.6470588445663452,
+            0.2549019753932953
+          ],
+          "alpha": 1,
+          "hex": "#F8A541"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10059",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L56": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9803921580314636,
+            0.729411780834198,
+            0.43529412150382996
+          ],
+          "alpha": 1,
+          "hex": "#FABA6F"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10056",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L37": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9843137264251709,
+            0.8156862854957581,
+            0.615686297416687
+          ],
+          "alpha": 1,
+          "hex": "#FBD09D"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10057",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D91": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.5411764979362488,
+            0.10196078568696976
+          ],
+          "alpha": 1,
+          "hex": "#E88A1A"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9955",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D77": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.772549033164978,
+            0.4588235318660736,
+            0.08627451211214066
+          ],
+          "alpha": 1,
+          "hex": "#C57516"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9922",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D53": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.529411792755127,
+            0.3137255012989044,
+            0.05882352963089943
+          ],
+          "alpha": 1,
+          "hex": "#87500F"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9921",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D33": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3294117748737335,
+            0.19607843458652496,
+            0.03529411926865578
+          ],
+          "alpha": 1,
+          "hex": "#543209"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9920",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L87_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.5921568870544434,
+            0.14509804546833038
+          ],
+          "alpha": 0.8700000047683716,
+          "hex": "#F79725"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10055",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D85_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.5411764979362488,
+            0.10196078568696976
+          ],
+          "alpha": 0.8500000238418579,
+          "hex": "#E88A1A"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9927",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L66_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.5921568870544434,
+            0.14509804546833038
+          ],
+          "alpha": 0.6600000262260437,
+          "hex": "#F79725"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10054",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D58_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.5411764979362488,
+            0.10196078568696976
+          ],
+          "alpha": 0.5799999833106995,
+          "hex": "#E88A1A"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9931",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L45_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.5921568870544434,
+            0.14509804546833038
+          ],
+          "alpha": 0.44999998807907104,
+          "hex": "#F79725"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10053",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D36_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.5411764979362488,
+            0.10196078568696976
+          ],
+          "alpha": 0.36000001430511475,
+          "hex": "#E88A1A"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9935",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L32_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.5921568870544434,
+            0.14509804546833038
+          ],
+          "alpha": 0.3199999928474426,
+          "hex": "#F79725"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10052",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D28_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.5411764979362488,
+            0.10196078568696976
+          ],
+          "alpha": 0.2800000011920929,
+          "hex": "#E88A1A"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9939",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L25_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.5921568870544434,
+            0.14509804546833038
+          ],
+          "alpha": 0.25,
+          "hex": "#F79725"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10051",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D22_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.5411764979362488,
+            0.10196078568696976
+          ],
+          "alpha": 0.2199999988079071,
+          "hex": "#E88A1A"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:9943",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L15_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274528503418,
+            0.5921568870544434,
+            0.14509804546833038
+          ],
+          "alpha": 0.15000000596046448,
+          "hex": "#F79725"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27648:10058",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D15_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9098039269447327,
+            0.5411764979362488,
+            0.10196078568696976
+          ],
+          "alpha": 0.15000000596046448,
+          "hex": "#E88A1A"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27657:12932",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "red": {
+      "L70": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764740943909,
+            0.3137255012989044,
+            0.2862745225429535
+          ],
+          "alpha": 1,
+          "hex": "#F05049"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15517:80150",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L51": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.95686274766922,
+            0.48627451062202454,
+            0.46666666865348816
+          ],
+          "alpha": 1,
+          "hex": "#F47C77"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10243",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L41": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9647058844566345,
+            0.5882353186607361,
+            0.572549045085907
+          ],
+          "alpha": 1,
+          "hex": "#F69692"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10247",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L29": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9725490212440491,
+            0.6980392336845398,
+            0.686274528503418
+          ],
+          "alpha": 1,
+          "hex": "#F8B2AF"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10251",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D86": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.3490196168422699,
+            0.32549020648002625
+          ],
+          "alpha": 1,
+          "hex": "#DB5953"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16742",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D76": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7568627595901489,
+            0.30588236451148987,
+            0.2862745225429535
+          ],
+          "alpha": 1,
+          "hex": "#C14E49"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16741",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D55": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5490196347236633,
+            0.2235294133424759,
+            0.2078431397676468
+          ],
+          "alpha": 1,
+          "hex": "#8C3935"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16740",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D35": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3450980484485626,
+            0.1411764770746231,
+            0.12941177189350128
+          ],
+          "alpha": 1,
+          "hex": "#582421"
+        },
+        "$description": "D/L 为暗色/亮色，数值为HSB中的B/S值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16739",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L75_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764740943909,
+            0.3137255012989044,
+            0.2862745225429535
+          ],
+          "alpha": 0.75,
+          "hex": "#F05049"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27642:10180",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L60_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764740943909,
+            0.3137255012989044,
+            0.2862745225429535
+          ],
+          "alpha": 0.6000000238418579,
+          "hex": "#F05049"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35322",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L44_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764740943909,
+            0.3137255012989044,
+            0.2862745225429535
+          ],
+          "alpha": 0.4399999976158142,
+          "hex": "#F05049"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64746",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L20_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764740943909,
+            0.3137255012989044,
+            0.2862745225429535
+          ],
+          "alpha": 0.20000000298023224,
+          "hex": "#F05049"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35331",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L16_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764740943909,
+            0.3137255012989044,
+            0.2862745225429535
+          ],
+          "alpha": 0.1599999964237213,
+          "hex": "#F05049"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64737",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "L8_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764740943909,
+            0.3137255012989044,
+            0.2862745225429535
+          ],
+          "alpha": 0.07999999821186066,
+          "hex": "#F05049"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35336",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D88_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.3490196168422699,
+            0.32549020648002625
+          ],
+          "alpha": 0.8799999952316284,
+          "hex": "#DB5953"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16746",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D64_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.3490196168422699,
+            0.32549020648002625
+          ],
+          "alpha": 0.6399999856948853,
+          "hex": "#DB5953"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16750",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D40_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.3490196168422699,
+            0.32549020648002625
+          ],
+          "alpha": 0.4000000059604645,
+          "hex": "#DB5953"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35327",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D28_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.3490196168422699,
+            0.32549020648002625
+          ],
+          "alpha": 0.2800000011920929,
+          "hex": "#DB5953"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:64750",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D22_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.3490196168422699,
+            0.32549020648002625
+          ],
+          "alpha": 0.2199999988079071,
+          "hex": "#DB5953"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27651:16754",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "D14_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8588235378265381,
+            0.3490196168422699,
+            0.32549020648002625
+          ],
+          "alpha": 0.14000000059604645,
+          "hex": "#DB5953"
+        },
+        "$description": "D/L 为暗色/亮色，带opaque 后缀的数值为透明度的数值",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:27630:35335",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    },
+    "brand": {
+      "24": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7607843279838562,
+            0.8470588326454163,
+            0.8941176533699036
+          ],
+          "alpha": 1,
+          "hex": "#C2D8E4"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71532",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "40": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6000000238418579,
+            0.7450980544090271,
+            0.8235294222831726
+          ],
+          "alpha": 1,
+          "hex": "#99BED2"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71490",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "60": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4000000059604645,
+            0.6196078658103943,
+            0.7333333492279053
+          ],
+          "alpha": 1,
+          "hex": "#669EBB"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71486",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.364705890417099,
+            0.5568627715110779
+          ],
+          "alpha": 1,
+          "hex": "#005D8E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:67541",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "60_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.364705890417099,
+            0.5568627715110779
+          ],
+          "alpha": 0.6000000238418579,
+          "hex": "#005D8E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71582",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "40_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.364705890417099,
+            0.5568627715110779
+          ],
+          "alpha": 0.4000000059604645,
+          "hex": "#005D8E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71590",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "24_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.364705890417099,
+            0.5568627715110779
+          ],
+          "alpha": 0.23999999463558197,
+          "hex": "#005D8E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71594",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "10_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.364705890417099,
+            0.5568627715110779
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#005D8E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71602",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "8_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.364705890417099,
+            0.5568627715110779
+          ],
+          "alpha": 0.07999999821186066,
+          "hex": "#005D8E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71606",
+          "com.figma.hiddenFromPublishing": true
+        }
+      },
+      "4_opaque": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0.364705890417099,
+            0.5568627715110779
+          ],
+          "alpha": 0.03999999910593033,
+          "hex": "#005D8E"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:15507:71610",
+          "com.figma.hiddenFromPublishing": true
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "eufy_light"
+  }
+}
